@@ -5,7 +5,7 @@
 
 ## Overview of Modifications
 
-The original notebook contained extensive student demonstration material, multiple redundant or experimental quantum circuit constructions, and verbose explanatory blocks intended for classroom use. The **Working_Copy_Quantum_Network_Congestion_Diagnosis 2026.ipynb** represents a streamlined and focused version.
+The original notebook contained extensive student demonstration material, experimental quantum circuit constructions, and explanatory blocks intended for classroom use. The **Working_Copy_Quantum_Network_Congestion_Diagnosis 2026.ipynb** represents a streamlined and focused version.
 
 ### Summary of Key Changes
 
