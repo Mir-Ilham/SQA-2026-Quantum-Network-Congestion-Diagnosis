@@ -64,4 +64,5 @@ All experiments are run on local simulators.
 ## Repo Documentation
 
 1. `run_log.md` is the Main experiment log (what was changed, observed results, and conclusions from each run).
-2. `results/` folder Contains plots and output from experiments.
+2. `change_log.md` Summary of modifications made from the original notebook.
+3. `results/` folder Contains plots and output from experiments.
